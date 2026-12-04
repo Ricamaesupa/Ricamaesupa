@@ -70,9 +70,7 @@ I am a **Computer Science and ICT teacher** with a **BS in Information Technolog
 | **Leadership** | Curriculum Development & Mapping, Outcome-Based Education, Program Accreditation, Academic Planning |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,php,js,html,css,django,laravel&perline=8" alt="Programming and web tools" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=flutter,wordpress,mysql,git,github,vscode,figma,photoshop,premierepro&perline=9" alt="Frameworks, tools and design" />
+  <img src="https://skillicons.dev/icons?i=java,python,php,js,html,css,django,laravel,flutter,wordpress,mysql,git,github,vscode,figma,photoshop,pr,aftereffects&perline=9" alt="Programming, web, tools and design" />
 </p>
 
 ---
@@ -92,8 +90,7 @@ I am a **Computer Science and ICT teacher** with a **BS in Information Technolog
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ricamaesupa&show_icons=true&theme=default&hide_border=true&count_private=true&bg_color=ffffff&title_color=2f80ed&text_color=434d58&icon_color=1f6feb" alt="Rica's GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ricamaesupa&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=2f80ed&text_color=434d58" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ricamaesupa&theme=default" alt="Rica's GitHub Stats" />
 </p>
 
 <p align="center">
