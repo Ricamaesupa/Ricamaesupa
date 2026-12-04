@@ -26,13 +26,15 @@ Reach me at ricamaesupa22@gmail.com or see my work at [ricamaesupa-portfolio.pag
 
 I am a **Computer Science and ICT teacher** with a **BS in Information Technology** and a **Master's in Information Technology in the dissertation phase**. I speak English and Filipino.
 
-- 🎓 **ITE Program Head, Holy Child College of Davao (2023–2025)** — curriculum development and mapping, outcome-based education, academic planning and program accreditation.
+- 🧑‍🏫 **Coding teacher, CIY Club, Thailand — Present** — Minecraft Education, MIT App Inventor, Micro:bit (MakeCode), Scratch, Code.org, Tinkercad, Figma and HTML/CSS/JavaScript.
+- 🤝 **Virtual Assistant — Present** — data management, CRM and email support, web content updates, research, social media assistance and Canva design.
 - 🏫 **Computer Science Teacher, Somtawin Witaedsuksa Huaymongkhon School, Hua Hin (2025–2026)** — Cambridge for primary and upper secondary, Western Australia curriculum for lower secondary.
-- 👩‍🏫 **College IT Instructor** — St. John Paul II College of Davao (2020–2023), University of Mindanao and Jose Maria College (part-time).
+- 🎓 **ITE Program Head, Holy Child College of Davao (2023–2025)** — curriculum development and mapping, outcome-based education, academic planning and program accreditation.
 - 🟩 **Minecraft Education Teacher (2023–2024)** — online, Singapore-based program.
+- 👩‍🏫 **College IT Instructor (2020–2023)** — St. John Paul II College of Davao, University of Mindanao and Jose Maria College (part-time).
 - 💻 **IT Developer, CIR Real Estate Corp. (2019–2020)** — web development, content management systems, digital marketing and e-commerce platforms.
-- 🧑‍🏫 **Coding teacher, CIY Club, Thailand** — Minecraft Education, MIT App Inventor, Micro:bit (MakeCode), Scratch, Code.org, Tinkercad, Figma and HTML/CSS/JavaScript.
-- 🤝 **Virtual Assistant** — data management, CRM and email support, web content updates, research, social media assistance and Canva design.
+- 🌐 **On-the-Job Training: Web Developer, University of Mindanao (2018–2019)**.
+- 🎨 **Layout Artist, 2CA Arts & Grafix (2017–2018)**.
 
 ---
 
@@ -84,6 +86,20 @@ I am a **Computer Science and ICT teacher** with a **BS in Information Technolog
 - **Microsoft Technology Associate — Database**
 - **Microsoft Technology Associate — Networking Fundamentals**
 - **NCII — Computer Systems Servicing (CSS)**
+
+---
+
+## 🏆 Achievements
+
+- **Exemplary Service Awardee** — IT Education Summit
+- **Speaker and Lead Trainer** — Mindanao Conference for IT Educators
+- **Research Presenter** — Mindanao Conference for IT Educators 2024
+- **Capstone Panelist and Adviser**
+- **Treasurer** — Council of Deans for IT Education XI
+- **ICT Advocacy Video Competition Judge**
+- **Guest Speaker and Lead Trainer** — College Faculty Orientation and Development
+- **Presenter, ICT** — MCITS 2019
+- **Career Guidance Speaker**
 
 ---
 
