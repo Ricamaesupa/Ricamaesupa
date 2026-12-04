@@ -1,6 +1,8 @@
+<div align="center">
+
 # Rica Mae Gabutero Supa
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=ICT+%26+Computer+Science+Teacher;Virtual+Assistant;Curriculum+Developer;Coding+Teacher+%E2%80%94+Minecraft%2C+MIT+App+Inventor%2C+Micro%3Abit)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=45&lines=ICT+%26+Computer+Science+Teacher;Virtual+Assistant;Curriculum+Developer)](https://git.io/typing-svg)
 
 **ICT & Computer Science teacher and tech-savvy Virtual Assistant — helping students learn by building, and helping businesses reclaim their time with reliable data, CRM, web content and social media support.**
 
@@ -12,12 +14,17 @@ Reach me at ricamaesupa22@gmail.com or see my work at [ricamaesupa-portfolio.pag
 
 [![Email](https://img.shields.io/badge/Email-ricamaesupa22@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricamaesupa22@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ricamaesupa--portfolio.pages.dev-38BDF8?style=for-the-badge&logo=google-chrome&logoColor=white)](https://ricamaesupa-portfolio.pages.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rica_Mae_Supa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rica-mae-supa-88b8b930a/)
+[![Instagram](https://img.shields.io/badge/Instagram-ricayomae-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ricayomae/)
+[![Facebook](https://img.shields.io/badge/Facebook-krurica-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/krurica)
+
+</div>
 
 ---
 
 ## ⚡ About Me
 
-I am a **Computer Science and ICT teacher** with a **BS in Information Technology** and a **Master's in Information Technology in the dissertation phase**.
+I am a **Computer Science and ICT teacher** with a **BS in Information Technology** and a **Master's in Information Technology in the dissertation phase**. I speak English and Filipino.
 
 - 🎓 **ITE Program Head, Holy Child College of Davao (2023–2025)** — curriculum development and mapping, outcome-based education, academic planning and program accreditation.
 - 🏫 **Computer Science Teacher, Somtawin Witaedsuksa Huaymongkhon School, Hua Hin (2025–2026)** — Cambridge for primary and upper secondary, Western Australia curriculum for lower secondary.
@@ -26,8 +33,6 @@ I am a **Computer Science and ICT teacher** with a **BS in Information Technolog
 - 💻 **IT Developer, CIR Real Estate Corp. (2019–2020)** — web development, content management systems, digital marketing and e-commerce platforms.
 - 🧑‍🏫 **Coding teacher, CIY Club, Thailand** — Minecraft Education, MIT App Inventor, Micro:bit (MakeCode), Scratch, Code.org, Tinkercad, Figma and HTML/CSS/JavaScript.
 - 🤝 **Virtual Assistant** — data management, CRM and email support, web content updates, research, social media assistance and Canva design.
-
-I speak English and Filipino.
 
 ---
 
@@ -64,6 +69,12 @@ I speak English and Filipino.
 | **Teaching & LMS** | Google Classroom, Schoology, Blackboard, Edmodo, Minecraft Education, Scratch, Code.org, MIT App Inventor, Micro:bit (MakeCode), Tinkercad, Kahoot / Quizizz / Blooket, OBS Studio |
 | **Leadership** | Curriculum Development & Mapping, Outcome-Based Education, Program Accreditation, Academic Planning |
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,php,js,html,css,django,laravel&perline=8" alt="Programming and web tools" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=flutter,wordpress,mysql,git,github,vscode,figma,photoshop,premierepro&perline=9" alt="Frameworks, tools and design" />
+</p>
+
 ---
 
 ## 📜 Certifications
@@ -80,9 +91,18 @@ I speak English and Filipino.
 
 ## 📊 GitHub Activity
 
-![Rica's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ricamaesupa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ricamaesupa&layout=compact&theme=tokyonight&hide_border=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Ricamaesupa&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ricamaesupa&show_icons=true&theme=default&hide_border=true&count_private=true&bg_color=ffffff&title_color=2f80ed&text_color=434d58&icon_color=1f6feb" alt="Rica's GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ricamaesupa&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=2f80ed&text_color=434d58" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ricamaesupa&theme=default&hide_border=true&background=ffffff&ring=38BDF8&fire=EA4335&currStreakLabel=38BDF8&sideNums=434d58&sideLabels=434d58&dates=434d58" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ricamaesupa/Ricamaesupa/output/github-snake.svg" alt="Contribution Snake" />
+</p>
 
 ---
 
@@ -91,6 +111,10 @@ I speak English and Filipino.
 Whether you need **reliable VA support** — data, CRM, web content or social media — or an **ICT / Computer Science teacher** who teaches by building real things, let's talk.
 
 📧 ricamaesupa22@gmail.com · 🌐 [ricamaesupa-portfolio.pages.dev](https://ricamaesupa-portfolio.pages.dev/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rica_Mae_Supa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rica-mae-supa-88b8b930a/)
+[![Instagram](https://img.shields.io/badge/Instagram-ricayomae-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ricayomae/)
+[![Facebook](https://img.shields.io/badge/Facebook-krurica-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/krurica)
 
 ---
 
