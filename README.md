@@ -10,6 +10,8 @@ Based in Davao City, Philippines · Teaching in Thailand · Working remotely wit
 
 **🚀 Available for new VA and teaching projects**
 
+🔭 Currently building Rubric Builder with Ray Joshua, and applying for ICT / Computer Science teaching roles in Bangkok.
+
 Reach me at ricamaesupa22@gmail.com or see my work at [ricamaesupa-portfolio.pages.dev](https://ricamaesupa-portfolio.pages.dev/)
 
 [![Email](https://img.shields.io/badge/Email-ricamaesupa22@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricamaesupa22@gmail.com)
