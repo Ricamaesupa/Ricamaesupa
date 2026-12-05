@@ -105,6 +105,9 @@ I am a **Computer Science and ICT teacher** with a **BS in Information Technolog
 
 ## 📊 GitHub Activity
 
+**GitHub Achievements earned:** ⚡ Quickdraw · 👥 Pair Extraordinaire
+
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ricamaesupa&theme=default" alt="Rica's GitHub Stats" />
 </p>
